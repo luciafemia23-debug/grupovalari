@@ -1,5 +1,10 @@
+import { Facebook, Instagram, Youtube } from "lucide-react";
 
-
+const socials = [
+  { name: "Facebook", url: "https://www.facebook.com/valari.arivalsar/", Icon: Facebook },
+  { name: "Instagram", url: "https://www.instagram.com/grupo_valari", Icon: Instagram },
+  { name: "YouTube", url: "https://www.youtube.com/@arivalsar-grupovalari-2607", Icon: Youtube },
+];
 
 const HeroSection = () => {
   const scrollTo = (id: string) => {
@@ -33,6 +38,24 @@ const HeroSection = () => {
           >
             Contactar
           </button>
+        </div>
+
+        <div
+          className="flex justify-center gap-4 mt-8 animate-fade-in-up"
+          style={{ animationDelay: "0.7s" }}
+        >
+          {socials.map(({ name, url, Icon }) => (
+            <a
+              key={name}
+              href={url}
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label={name}
+              className="flex items-center justify-center w-11 h-11 rounded-full border border-flamenco-ivory/30 text-flamenco-ivory/80 transition-all duration-300 hover:text-primary hover:border-primary hover:-translate-y-0.5"
+            >
+              <Icon size={20} strokeWidth={1.75} />
+            </a>
+          ))}
         </div>
       </div>
 
