@@ -10,12 +10,12 @@ import {
 const events = [
   {
     id: 1,
-    image: "/images/cartel flashmob flameco ensayo.png",
-    title: "Ensayo de Flashmob de Flamenco",
-    date: "Del 21 de octubre hasta diciembre",
-    location: "Sala parroquial Valdefierro",
-    description: "Miércoles 18:00 - 19:00",
-    detail: "Preparación para nuestro flashmob navideño",
+    image: "/images/cartel flashmob flamenco.png",
+    title: "Flashmob Flamenco",
+    date: "13 de diciembre a las 12:00 h",
+    location: "Calle Alfonso I, junto a la Plaza del Pilar, Zaragoza",
+    description: "Vermut a partir de las 12:45 h en el Pub Triana",
+    detail: "C/ Contamina, 9 · Zaragoza",
   },
 ];
 
@@ -63,7 +63,7 @@ const EventsSection = () => {
 
         {events.length > 0 ? (
           <>
-            <div className="grid grid-cols-1 gap-12 max-w-md mx-auto">
+            <div className="grid grid-cols-1 gap-12 max-w-sm mx-auto">
               {events.map((event, i) => (
                 <div 
                   key={event.id}
@@ -73,7 +73,7 @@ const EventsSection = () => {
                     className="relative overflow-hidden rounded-lg shadow-xl cursor-pointer transition-transform duration-300 hover:scale-[1.02]"
                     onClick={() => setSelectedImage(i)}
                   >
-                    <div className="aspect-[3/4] w-full flex items-center justify-center bg-muted/20">
+                    <div className="aspect-[9/16] w-full flex items-center justify-center bg-muted/20">
                       <img 
                         src={event.image} 
                         alt={event.title}
