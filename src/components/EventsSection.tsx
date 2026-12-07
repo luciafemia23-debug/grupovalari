@@ -14,8 +14,8 @@ const events = [
     title: "Flashmob Flamenco",
     date: "13 de diciembre a las 12:00 h",
     location: "Calle Alfonso I, junto a la Plaza del Pilar, Zaragoza",
-    description: "Vermut a partir de las 12:45 h en el Pub Triana",
-    detail: "C/ Contamina, 9 · Zaragoza",
+    description: "Vermut a partir de las 12:45 h",
+    detail: "En el Pub Triana",
   },
 ];
 
